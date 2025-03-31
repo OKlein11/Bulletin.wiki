@@ -1,4 +1,4 @@
-Bulletin is made up of 2 important objects.
+Bulletin is made up of 3 important objects.
 - The Bulletin, the main object. You add on the content you want to this object and then can send it
 - The Section. Sections are pieces that you add onto bulletin and come in all sorts of varieties
 - The EmailServer, which handles the logic of sending Bulletins over email
